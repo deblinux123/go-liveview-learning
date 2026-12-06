@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="counter">
+        <h1>Go Live Counter</h1>
+
+        <h2>{{.Assigns.Count}}</h2>
+
+        <button live-click="decrement">-</button>
+        <button live-click="increment">+</button>
+    </div>
+
+    <script src="/live.js"></script>
+</body>
+
+</html>
